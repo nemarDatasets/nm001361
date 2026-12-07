@@ -1,0 +1,121 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jeong, Jeong-Hyun": {
+      "orcid": "0000-0001-6940-2700",
+      "affiliations": [
+        {
+          "name": "Department of Brain and Cognitive Engineering, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul 02841, South Korea"
+        }
+      ]
+    },
+    "Cho, Jeong-Hyun": {
+      "orcid": "0000-0003-4837-6333"
+    },
+    "Shim, Kyung-Hwan": {
+      "orcid": "0000-0003-3780-841X"
+    },
+    "Kwon, Byoung-Hee": {
+      "orcid": "0000-0002-5032-0892"
+    },
+    "Lee, Byeong-Hoo": {
+      "orcid": "0000-0001-8273-1293"
+    },
+    "Lee, Do-Yeun": {
+      "orcid": "0000-0002-6608-1435"
+    },
+    "Lee, Dae-Hyeok": {
+      "orcid": "0000-0002-2238-8910"
+    },
+    "Lee, Seong-Whan": {
+      "orcid": "0000-0002-6249-4996",
+      "affiliations": [
+        {
+          "name": "Department of Brain and Cognitive Engineering, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul 02841, South Korea"
+        },
+        {
+          "name": "Department of Artificial Intelligence, Korea University, 145 Anam-ro, Seongbuk-gu, Seoul 02841, South Korea"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.19021435",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1093/gigascience/giaa098",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.19021430",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001361",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001361",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5524/100788",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "title": "Jeong2020 — Multimodal EEG for 11 intuitive movement tasks (resampled 1000 Hz, part 4/5: sub16-sub20)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "49.91 GB (175 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted EEG dataset (part 4 of 5, subjects 16-20) from a multimodal study of 11 intuitive upper-extremity movement tasks. Participants performed reaching, multi-grasp and twisting tasks in both motor imagery and real movement conditions across three sessions. Recordings include EEG, EMG and EOG channels, resampled from 2500 Hz to 1000 Hz from the original GigaDB release.",
+  "methods_description": "BrainVision recordings with 71 channels (EEG, EMG, EOG) were originally acquired at 2500 Hz and resampled to 1000 Hz. Each subject completed 3 sessions of reaching, multigrasp and twist tasks under motor imagery and real movement conditions.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "movement execution"
+    },
+    {
+      "term": "upper extremity"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    }
+  ],
+  "source_hash": "751a2b0636501332301338587d4acf8dbe9164321b54477f43090484a64a3d89"
+}
