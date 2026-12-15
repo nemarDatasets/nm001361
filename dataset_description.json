@@ -1,5 +1,5 @@
 {
-  "Name": "Jeong2020 — Multimodal EEG for 11 intuitive movement tasks (resampled 1000 Hz, part 4/5: sub16-sub20)",
+  "Name": "Jeong2020 \u2014 Multimodal EEG for 11 intuitive movement tasks (resampled 1000 Hz, part 4/5: sub16-sub20)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -26,6 +26,6 @@
   "EthicsApprovals": [
     "All the experimental protocols and environments were reviewed and approved by the Institutional Review Board (IRB) at Korea University (1040548-KU-IRB-17-181-A-2). Ethical Approval This study was reviewed and approved by the Institutional Review Board at Korea University (1040548-KU-IRB-17-181-A-2)."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
