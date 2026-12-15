@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Jeong2020 — Multimodal EEG for 11 intuitive movement tasks (resampled 1000 Hz, part 4/5: sub16-sub20)",
+  "description": "A BIDS-formatted repackaging of EEG recordings from Jeong et al. (2020), covering 11 intuitive movement tasks of a single upper extremity. This part includes subjects 16-20, recorded over three sessions. The tasks are reaching, multigrasp and twist, each in motor imagery and real movement conditions. Recordings were resampled from 2500 Hz to 1000 Hz and retain all EEG, EMG and EOG channels (71 in total).",
+  "methods_description": "Raw BrainVision recordings (71 channels: EEG, EMG, EOG) were originally acquired at 2500 Hz and resampled to 1000 Hz. Each subject completed 3 sessions of reaching, multigrasp and twist tasks in motor imagery and real movement conditions.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Jeong, Jeong-Hyun": {
       "orcid": "0000-0001-6940-2700",
@@ -40,6 +45,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "upper extremity"
+    },
+    {
+      "term": "movement tasks"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "EMG"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.19021435",
@@ -72,14 +97,11 @@
       "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "Jeong2020 — Multimodal EEG for 11 intuitive movement tasks (resampled 1000 Hz, part 4/5: sub16-sub20)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "49.91 GB (175 files)"
   ],
@@ -93,29 +115,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "A BIDS-formatted EEG dataset (part 4 of 5, subjects 16-20) from a multimodal study of 11 intuitive upper-extremity movement tasks. Participants performed reaching, multi-grasp and twisting tasks in both motor imagery and real movement conditions across three sessions. Recordings include EEG, EMG and EOG channels, resampled from 2500 Hz to 1000 Hz from the original GigaDB release.",
-  "methods_description": "BrainVision recordings with 71 channels (EEG, EMG, EOG) were originally acquired at 2500 Hz and resampled to 1000 Hz. Each subject completed 3 sessions of reaching, multigrasp and twist tasks under motor imagery and real movement conditions.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "movement execution"
-    },
-    {
-      "term": "upper extremity"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    }
-  ],
-  "source_hash": "751a2b0636501332301338587d4acf8dbe9164321b54477f43090484a64a3d89"
+  "source_hash": "c9c220ebcd91d5772694842ccaffa9e95f96ccfcf04d8129e6ed56ad447bf84c"
 }
