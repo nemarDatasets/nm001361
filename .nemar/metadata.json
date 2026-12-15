@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Jeong2020 — Multimodal EEG for 11 intuitive movement tasks (resampled 1000 Hz, part 4/5: sub16-sub20)",
-  "description": "A BIDS-formatted repackaging of EEG recordings from Jeong et al. (2020), covering 11 intuitive movement tasks of a single upper extremity. This part includes subjects 16-20, recorded over three sessions. The tasks are reaching, multigrasp and twist, each in motor imagery and real movement conditions. Recordings were resampled from 2500 Hz to 1000 Hz and retain all EEG, EMG and EOG channels (71 in total).",
-  "methods_description": "Raw BrainVision recordings (71 channels: EEG, EMG, EOG) were originally acquired at 2500 Hz and resampled to 1000 Hz. Each subject completed 3 sessions of reaching, multigrasp and twist tasks in motor imagery and real movement conditions.",
+  "description": "A BIDS-formatted EEG dataset from Jeong et al. (2020), part 4 of 5, covering subjects 16-20. It contains multimodal recordings (EEG, EMG, EOG) from 11 intuitive upper-extremity movement tasks: reaching, multi-grasp, and twisting, each performed as motor imagery and as real movement, across three sessions. The BrainVision recordings were resampled from 2500 Hz to 1000 Hz to keep downloads practical.",
+  "methods_description": "Multimodal signals (71 channels: EEG, EMG, EOG) were recorded in BrainVision format across 3 sessions per subject. Tasks were reaching, multigrasp, and twist, each in motor imagery and real movement conditions. Original 2500 Hz recordings were resampled to 1000 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,16 +53,16 @@
       "term": "motor imagery"
     },
     {
-      "term": "upper extremity"
-    },
-    {
-      "term": "movement tasks"
+      "term": "upper extremity movement"
     },
     {
       "term": "brain-computer interface"
     },
     {
-      "term": "EMG"
+      "term": "electromyography"
+    },
+    {
+      "term": "BrainVision"
     }
   ],
   "related_identifiers": [
