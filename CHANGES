@@ -1,3 +1,6 @@
+1.0.2  2026-12-15
+	- Verified committed identifier screen (174/174 BrainVision recordings clean) and BIDS metadata for publication.
+
 1.0.1 2026-12-07
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
