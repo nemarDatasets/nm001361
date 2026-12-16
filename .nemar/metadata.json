@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Jeong2020 — Multimodal EEG for 11 intuitive movement tasks (resampled 1000 Hz, part 4/5: sub16-sub20)",
-  "description": "A BIDS-formatted EEG dataset from Jeong et al. (2020), part 4 of 5, covering subjects 16-20. It contains multimodal recordings (EEG, EMG, EOG) from 11 intuitive upper-extremity movement tasks: reaching, multi-grasp, and twisting, each performed as motor imagery and as real movement, across three sessions. The BrainVision recordings were resampled from 2500 Hz to 1000 Hz to keep downloads practical.",
-  "methods_description": "Multimodal signals (71 channels: EEG, EMG, EOG) were recorded in BrainVision format across 3 sessions per subject. Tasks were reaching, multigrasp, and twist, each in motor imagery and real movement conditions. Original 2500 Hz recordings were resampled to 1000 Hz.",
+  "description": "A BIDS-formatted subset (part 4 of 5, subjects 16-20) of a multimodal EEG, EMG and EOG dataset recorded during 11 intuitive upper-extremity movement tasks. Participants performed reaching, multi-grasp and twist movements, both as real movements and as motor imagery, across three sessions. Recordings were resampled from 2500 Hz to 1000 Hz and stored in BrainVision format with all 71 channels preserved.",
+  "methods_description": "Multimodal signals (EEG, EMG, EOG; 71 channels) were recorded in BrainVision format over three sessions per subject, covering three tasks (reaching, multigrasp, twist) in motor imagery and real movement conditions. Original recordings at 2500 Hz were resampled to 1000 Hz for this deposit.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,16 +53,23 @@
       "term": "motor imagery"
     },
     {
-      "term": "upper extremity movement"
+      "term": "movement execution"
+    },
+    {
+      "term": "upper extremity"
     },
     {
       "term": "brain-computer interface"
     },
     {
-      "term": "electromyography"
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "BrainVision"
+      "term": "Electrooculography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
     }
   ],
   "related_identifiers": [
@@ -115,5 +122,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c9c220ebcd91d5772694842ccaffa9e95f96ccfcf04d8129e6ed56ad447bf84c"
+  "source_hash": "d9fcbc9ec769f0ff590277d05094f4c21045b9e80f9257c6faf2289f3e24a1e5"
 }
